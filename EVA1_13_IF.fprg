@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1_13_IF"/>
+        <attribute name="authors" value="ALEJANDRO JAQUEZ"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-06 11:23:34 p. m."/>
+        <attribute name="created" value="QUxFSkFORFJPIEpBUVVFWjtERVNLVE9QLUlUSkRHNjY7MjAyNS0wOS0wNjsxMDo0OTo0MiBwLiBtLjszNjg5"/>
+        <attribute name="edited" value="QUxFSkFORFJPIEpBUVVFWjtERVNLVE9QLUlUSkRHNjY7MjAyNS0wOS0wNjsxMToyMzozNCBwLiBtLjsxOzM3OTE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="CALIFA" type="Real" array="False" size=""/>
+            <output expression="&quot;INTRODUSE TU CALIFA&quot;" newline="True"/>
+            <input variable="CALIFA"/>
+            <if expression="CALIFA&gt;=70">
+                <then>
+                    <output expression="&quot;FUGAA&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;AZOTES&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
